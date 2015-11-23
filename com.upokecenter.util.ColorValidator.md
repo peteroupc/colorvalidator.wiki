@@ -4,6 +4,7 @@
 
 Contains methods to convert between different representations of HTML and
  CSS colors.
+
 ## Methods
 
 * `static double[] ColorHtmlToRgba(String x)`<br>
